@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Project Data, Database Dumps & Task Documents (Excluded from Git)
+exported_data/
+cleaned_data/
+audit_logs/
+*.csv
+*.xlsx
+*.xls
+*.sql
+*.pdf
+ai_preprocessing_cache.json
+Database.txt
+README_amira_training_custom_ar.txt
+
+# Streamlit secrets & local config
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+.env.*
+
+# Logs & temp
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
